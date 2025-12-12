@@ -1,1 +1,5 @@
 node_modules
+storage/datasets
+storage/key_value_stores/default/SDK_CRAWLER_STATISTICS_0.json
+storage/key_value_stores/default/SDK_SESSION_POOL_STATE.json
+storage/request_queues

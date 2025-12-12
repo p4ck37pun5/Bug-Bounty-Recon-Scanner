@@ -32,7 +32,7 @@ Actor.main(async () => {
         proxyConfiguration: proxyInput = {},
     } = input;
 
-    // Normalize & validate startUrls: expect [{ url: "https://example.com" }, ...]
+    // Normalize & validate startUrls
     const validStartUrls = (Array.isArray(startUrls) ? startUrls : [])
         .filter((item) => item && typeof item.url === 'string' && item.url.trim().length > 0)
         .map((item) => normalizeBaseUrl(item.url));
@@ -44,28 +44,23 @@ Actor.main(async () => {
 
     log.info(`Starting Bug Bounty Recon Scanner for ${validStartUrls.length} domains`);
 
-    // Build ProxyConfiguration instance (or null) from UI-like input
+    // Proxy configuration (optional)
     let proxyConfiguration = null;
     try {
-        // If you’re not logged in / want local only, this will just be null when useApifyProxy is false
         if (proxyInput && proxyInput.useApifyProxy) {
             proxyConfiguration = await Actor.createProxyConfiguration({
                 useApifyProxy: true,
                 groups: proxyInput.apifyProxyGroups,
                 countryCode: proxyInput.apifyProxyCountry,
             });
-        } else {
-            // No proxy for local tests
-            proxyConfiguration = null;
         }
     } catch (e) {
-        log.warning(`Failed to create proxy configuration, continuing without proxy: ${e.message}`);
-        proxyConfiguration = null;
+        log.warning(`Proxy setup failed, running without proxy: ${e.message}`);
     }
 
     const requestQueue = await RequestQueue.open();
 
-    // Seed queue with page + admin paths per domain
+    // Seed queue with base URLs + admin paths
     for (const base of validStartUrls) {
         await requestQueue.addRequest({
             url: base,
@@ -80,7 +75,7 @@ Actor.main(async () => {
                     userData: { type: 'admin', baseUrl: base },
                 });
             } catch {
-                // Ignore malformed paths
+                // Skip invalid paths
             }
         }
     }
@@ -88,72 +83,129 @@ Actor.main(async () => {
     const crawler = new PlaywrightCrawler({
         requestQueue,
         maxRequestsPerCrawl: maxRequests,
-        maxConcurrency: 3,
-        maxRequestsPerMinute: 60,
-        // Only pass proxyConfiguration if it is a real ProxyConfiguration instance
+        maxConcurrency: 2,
+        maxRequestsPerMinute: 45,
+        maxRequestRetries: 1,                    // Fail fast after 1 retry
         ...(proxyConfiguration ? { proxyConfiguration } : {}),
         headless: true,
-        requestHandlerTimeoutSecs: 40,
+        requestHandlerTimeoutSecs: 30,
+        navigationTimeoutSecs: 25 * 1000,
+        retryOnBlocked: false,
+        launchContext: {
+            launchOptions: {
+                ignoreHTTPSErrors: true,             // ✅ Fix SSL cert errors
+                args: ['--no-sandbox', '--disable-setuid-sandbox'],
+            },
+        },
 
-        async requestHandler({ request, page, response }) {
+        // Handle permanent failures gracefully
+        async failedRequestHandler({ request }) {
+            log.warning(`Failed permanently: ${request.url} after max retries`);
+            
+            await dataset.pushData({
+                url: request.url,
+                status: 0,
+                type: request.userData?.type || 'unknown',
+                isHttps: request.url.startsWith('https://'),
+                baseUrl: request.userData?.baseUrl || '',
+                riskScore: 0,
+                riskTags: ['network_error'],
+                headerFindings: {},
+                pageFindings: { error: 'max_retries_exceeded' },
+                timestamp: new Date().toISOString(),
+            });
+        },
+
+        async requestHandler({ request, page, response, error }) {
             const { type, depth = 0, baseUrl } = request.userData;
             const url = request.url;
 
-            if (!response) {
-                log.warning(`No response for ${url}`);
+            // Handle no response or network errors
+            if (!response || error) {
+                log.warning(`No response for ${url}: ${error?.message || 'unknown error'}`);
+                
+                await dataset.pushData({
+                    url,
+                    status: 0,
+                    type,
+                    isHttps: url.startsWith('https://'),
+                    baseUrl,
+                    riskScore: 0,
+                    riskTags: ['network_error'],
+                    headerFindings: {},
+                    pageFindings: { error: error?.message || 'no_response' },
+                    timestamp: new Date().toISOString(),
+                });
                 return;
             }
 
-            const status = response.status();
-            const isHttps = url.startsWith('https://');
+            try {
+                const status = response.status();
+                const isHttps = url.startsWith('https://');
 
-            // Collect headers in lowercase
-            const rawHeaders = await response.allHeaders();
-            const headers = {};
-            for (const [k, v] of Object.entries(rawHeaders)) {
-                headers[k.toLowerCase()] = v;
-            }
+                // Analyze headers
+                const rawHeaders = await response.allHeaders();
+                const headers = {};
+                for (const [k, v] of Object.entries(rawHeaders)) {
+                    headers[k.toLowerCase()] = v;
+                }
 
-            const headerFindings = analyzeHeaders(headers);
-            const pageFindings = await analyzePage(page, type, status, url, isHttps, checkXSS);
+                const headerFindings = analyzeHeaders(headers);
+                const pageFindings = await analyzePage(page, type, status, url, isHttps, checkXSS);
 
-            const riskScore = calculateRisk(
-                headerFindings,
-                pageFindings.isAdminOpen,
-                !isHttps,
-                pageFindings.isSensitive,
-            );
-            const riskTags = generateRiskTags(headerFindings, pageFindings, isHttps);
+                const riskScore = calculateRisk(
+                    headerFindings,
+                    pageFindings.isAdminOpen,
+                    !isHttps,
+                    pageFindings.isSensitive,
+                );
+                const riskTags = generateRiskTags(headerFindings, pageFindings, isHttps);
 
-            const result = {
-                url,
-                status,
-                type,
-                isHttps,
-                baseUrl,
-                riskScore,
-                riskTags,
-                headerFindings,
-                pageFindings,
-                timestamp: new Date().toISOString(),
-            };
+                const result = {
+                    url,
+                    status,
+                    type,
+                    isHttps,
+                    baseUrl,
+                    riskScore,
+                    riskTags,
+                    headerFindings,
+                    pageFindings,
+                    timestamp: new Date().toISOString(),
+                };
 
-            await dataset.pushData(result);
-            log.info(`Scanned ${url} | risk=${riskScore} | tags=${riskTags.join(', ')}`);
+                await dataset.pushData(result);
+                log.info(`Scanned ${url} | risk=${riskScore} | tags=${riskTags.join(', ')}`);
 
-            // Follow internal links for general pages
-            if (type === 'page' && depth < maxDepth) {
-                await followLinks(page, url, baseUrl, requestQueue, depth + 1);
+                // Follow internal links (pages only)
+                if (type === 'page' && depth < maxDepth) {
+                    await followLinks(page, url, baseUrl, requestQueue, depth + 1);
+                }
+            } catch (handlerError) {
+                log.error(`Handler error for ${url}: ${handlerError.message}`);
+                
+                await dataset.pushData({
+                    url,
+                    status: 0,
+                    type,
+                    isHttps: url.startsWith('https://'),
+                    baseUrl,
+                    riskScore: 0,
+                    riskTags: ['handler_error'],
+                    headerFindings: {},
+                    pageFindings: { error: handlerError.message },
+                    timestamp: new Date().toISOString(),
+                });
             }
         },
     });
 
     await crawler.run();
-
     await runPythonAnalyzer();
     log.info('Bug Bounty Recon Scanner finished.');
 });
 
+// Helper functions (unchanged)
 function normalizeBaseUrl(url) {
     const trimmed = url.trim();
     if (!/^https?:\/\//i.test(trimmed)) return `https://${trimmed}`;
@@ -200,45 +252,49 @@ async function analyzePage(page, type, status, url, isHttps, checkXSS) {
         xssPossible: false,
     };
 
-    const title = (await page.title()) || '';
-    const bodyText = (await page.textContent('body')) || '';
+    try {
+        const title = (await page.title()) || '';
+        const bodyText = (await page.textContent('body')) || '';
 
-    if (type === 'admin') {
-        const adminIndicators = [
-            /admin|dashboard|panel|control|wp-admin/i,
-            /sign in|log in|authentication|password/i,
-        ];
-        const hasAdminWords = adminIndicators.some((r) => r.test(bodyText));
-        const hasForbidden = /forbidden|access denied|unauthorized|403/i.test(bodyText);
+        if (type === 'admin') {
+            const adminIndicators = [
+                /admin|dashboard|panel|control|wp-admin/i,
+                /sign in|log in|authentication|password/i,
+            ];
+            const hasAdminWords = adminIndicators.some((r) => r.test(bodyText));
+            const hasForbidden = /forbidden|access denied|unauthorized|403/i.test(bodyText);
 
-        if (status === 200 && hasAdminWords && !hasForbidden) {
-            findings.isAdminOpen = true;
-            findings.adminType = title.toLowerCase().includes('login') ? 'login_page' : 'admin_content';
+            if (status === 200 && hasAdminWords && !hasForbidden) {
+                findings.isAdminOpen = true;
+                findings.adminType = title.toLowerCase().includes('login') ? 'login_page' : 'admin_content';
+            }
         }
-    }
 
-    if (
-        /(\.env|db_pass|database|connection string|aws_secret|api[_-]?key|private key)/i.test(bodyText)
-    ) {
-        findings.isSensitive = true;
-    }
-
-    const forms = await page.$$('form');
-    findings.hasForms = forms.length > 0;
-
-    if (checkXSS && forms.length > 0) {
-        try {
-            const probe = `<script>alert('xss')</script>`;
-            await page.evaluate((payload) => {
-                const inputs = document.querySelectorAll('input[type="text"], textarea');
-                inputs.forEach((i) => {
-                    i.value = payload;
-                });
-            }, probe);
-            findings.xssPossible = true;
-        } catch {
-            findings.xssPossible = false;
+        if (
+            /(\.env|db_pass|database|connection string|aws_secret|api[_-]?key|private key)/i.test(bodyText)
+        ) {
+            findings.isSensitive = true;
         }
+
+        const forms = await page.$$('form');
+        findings.hasForms = forms.length > 0;
+
+        if (checkXSS && forms.length > 0) {
+            try {
+                const probe = `<script>alert('xss')</script>`;
+                await page.evaluate((payload) => {
+                    const inputs = document.querySelectorAll('input[type="text"], textarea');
+                    inputs.forEach((i) => {
+                        i.value = payload;
+                    });
+                }, probe);
+                findings.xssPossible = true;
+            } catch {
+                findings.xssPossible = false;
+            }
+        }
+    } catch (pageError) {
+        findings.error = pageError.message;
     }
 
     return findings;
@@ -270,26 +326,30 @@ function generateRiskTags(headerFindings, findings, isHttps) {
 }
 
 async function followLinks(page, currentUrl, baseUrl, requestQueue, depth) {
-    const links = await page.$$eval('a[href]', (as) =>
-        as
-            .map((a) => a.getAttribute('href'))
-            .filter((href) => typeof href === 'string' && href.trim().length > 0)
-            .slice(0, 20),
-    );
+    try {
+        const links = await page.$$eval('a[href]', (as) =>
+            as
+                .map((a) => a.getAttribute('href'))
+                .filter((href) => typeof href === 'string' && href.trim().length > 0)
+                .slice(0, 20),
+        );
 
-    const baseOrigin = new URL(baseUrl).origin;
-    for (const href of links) {
-        try {
-            const abs = new URL(href, currentUrl);
-            if (abs.origin === baseOrigin) {
-                await requestQueue.addRequest({
-                    url: abs.href,
-                    userData: { depth, type: 'page', baseUrl },
-                });
+        const baseOrigin = new URL(baseUrl).origin;
+        for (const href of links) {
+            try {
+                const abs = new URL(href, currentUrl);
+                if (abs.origin === baseOrigin) {
+                    await requestQueue.addRequest({
+                        url: abs.href,
+                        userData: { depth, type: 'page', baseUrl },
+                    });
+                }
+            } catch {
+                // Ignore bad URLs
             }
-        } catch {
-            // Ignore bad URLs
         }
+    } catch (linkError) {
+        log.warning(`Link following failed for ${currentUrl}: ${linkError.message}`);
     }
 }
 

@@ -1,25 +1,51 @@
 {
-  "requestsFinished": 0,
-  "requestsFailed": 0,
-  "requestsRetries": 0,
-  "requestsFailedPerMinute": 0,
-  "requestsFinishedPerMinute": 0,
-  "requestMinDurationMillis": null,
-  "requestMaxDurationMillis": 0,
-  "requestTotalFailedDurationMillis": 0,
-  "requestTotalFinishedDurationMillis": 0,
-  "crawlerStartedAt": "2025-12-12T12:41:16.336Z",
-  "crawlerFinishedAt": "2025-12-12T12:41:16.515Z",
-  "statsPersistedAt": "2025-12-12T12:41:16.515Z",
-  "crawlerRuntimeMillis": 501,
-  "crawlerLastStartTimestamp": 1765543276014,
-  "requestRetryHistogram": [],
+  "requestsFinished": 18,
+  "requestsFailed": 4,
+  "requestsRetries": 6,
+  "requestsFailedPerMinute": 1,
+  "requestsFinishedPerMinute": 6,
+  "requestMinDurationMillis": 498,
+  "requestMaxDurationMillis": 45135,
+  "requestTotalFailedDurationMillis": 4857,
+  "requestTotalFinishedDurationMillis": 197782,
+  "crawlerStartedAt": "2025-12-12T16:39:27.738Z",
+  "crawlerFinishedAt": "2025-12-12T16:42:20.222Z",
+  "statsPersistedAt": "2025-12-12T16:42:20.222Z",
+  "crawlerRuntimeMillis": 172712,
+  "crawlerLastStartTimestamp": 1765557567510,
+  "requestRetryHistogram": [
+    16,
+    6
+  ],
   "statsId": 0,
-  "requestAvgFailedDurationMillis": null,
-  "requestAvgFinishedDurationMillis": null,
-  "requestTotalDurationMillis": 0,
-  "requestsTotal": 0,
-  "requestsWithStatusCode": {},
-  "errors": {},
-  "retryErrors": {}
+  "requestAvgFailedDurationMillis": 1214,
+  "requestAvgFinishedDurationMillis": 10988,
+  "requestTotalDurationMillis": 202639,
+  "requestsTotal": 22,
+  "requestsWithStatusCode": {
+    "200": 13,
+    "404": 5
+  },
+  "errors": {
+    "C:\\Users\\Isaac Muendo\\Desktop\\Bug-Bounty-Recon-Scanner\\node_modules\\@crawlee\\playwright\\internals\\utils\\playwright-utils.js:166:17": {
+      "missing error code": {
+        "Error": {
+          "page.goto: net::ERR_EMPTY_RESPONSE at _": {
+            "count": 4
+          }
+        }
+      }
+    }
+  },
+  "retryErrors": {
+    "C:\\Users\\Isaac Muendo\\Desktop\\Bug-Bounty-Recon-Scanner\\node_modules\\@crawlee\\playwright\\internals\\utils\\playwright-utils.js:166:17": {
+      "missing error code": {
+        "Error": {
+          "page.goto: net::ERR_EMPTY_RESPONSE at _": {
+            "count": 6
+          }
+        }
+      }
+    }
+  }
 }

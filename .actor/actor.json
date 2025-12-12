@@ -7,8 +7,8 @@
   "environmentVariables": {},
   "dockerfile": "./Dockerfile",
   "defaultRunOptions": {
-    "memoryMbytes": 1024,
-    "cpuCores": 0.5,
+    "memoryMbytes": 2048,
+    "cpuCores": 1,
     "timeoutSecs": 3600
   }
 }

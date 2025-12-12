@@ -1,9 +1,0 @@
-{
-	"id": "sXVRuH9VDAR7ok5",
-	"json": "{\"id\":\"sXVRuH9VDAR7ok5\",\"url\":\"https://httpbin.org/admin\",\"uniqueKey\":\"https://httpbin.org/admin\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://httpbin.org\"}}",
-	"method": "GET",
-	"orderNo": 1765543276491,
-	"retryCount": 0,
-	"uniqueKey": "https://httpbin.org/admin",
-	"url": "https://httpbin.org/admin"
-}

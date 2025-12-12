@@ -1,19 +1,23 @@
 {
+  "adminPaths": [
+    "/admin",
+    "/.env",
+    "/config"
+  ],
+  "maxDepth": 1,
+  "maxRequests": 50,
+  "checkXSS": false,
   "startUrls": [
     {
-      "url": "https://httpbin.org"
+      "url": "https://google-gruyere.appspot.com/"
     },
     {
-      "url": "https://example.com"
+      "url": "https://excellencequest.com"
     },
     {
       "url": "https://httpstat.us"
     }
   ],
-  "adminPaths": ["/admin", "/.env", "/config"],
-  "maxRequests": 20,
-  "maxDepth": 1,
-  "checkXSS": false,
   "proxyConfiguration": {
     "useApifyProxy": false
   }

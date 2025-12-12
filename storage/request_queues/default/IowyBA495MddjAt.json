@@ -1,9 +1,0 @@
-{
-	"id": "IowyBA495MddjAt",
-	"json": "{\"id\":\"IowyBA495MddjAt\",\"url\":\"https://httpbin.org/.env\",\"uniqueKey\":\"https://httpbin.org/.env\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://httpbin.org\"}}",
-	"method": "GET",
-	"orderNo": 1765543391399,
-	"retryCount": 0,
-	"uniqueKey": "https://httpbin.org/.env",
-	"url": "https://httpbin.org/.env"
-}
