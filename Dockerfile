@@ -1,16 +1,19 @@
 FROM apify/actor-node-playwright-chrome:latest
 
 USER root
+
 RUN apt-get update && \
-    apt-get install -y python3 python3-pip && \
-    ln -s /usr/bin/python3 /usr/bin/python && \
-    pip3 install --no-cache-dir -r /usr/src/app/requirements.txt || true
+    apt-get install -y python3 python3-venv python3-full && \
+    apt-get clean && rm -rf /var/lib/apt/lists/* && \
+    python3 -m venv /opt/venv && \
+    /opt/venv/bin/pip install --no-cache-dir apify-client pandas
+
+COPY package.json package-lock.json* ./
+RUN npm install --omit=dev --unsafe-perm && \
+    mkdir -p /home/node && \
+    chown -R node:node /home/node /opt/venv
+
 USER node
-
-COPY package.json ./
-COPY requirements.txt ./
-RUN npm install --only=prod
-
 COPY . ./
 
 CMD ["npm", "start"]

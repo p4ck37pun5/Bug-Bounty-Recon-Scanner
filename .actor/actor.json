@@ -1,10 +1,16 @@
 {
-  "name": "Bug Bounty Recon Scanner",
+  "name": "bug-bounty-recon-scanner",
   "title": "Bug Bounty Recon Scanner",
   "description": "Find exposed admin panels, missing security headers, sensitive files, and weak HTTPS configs across domains for bug bounty recon.",
   "version": "0.1",
+  "actorSpecification": 1,
   "buildTag": "latest",
   "environmentVariables": {},
+  "input": "./input_schema.json",
+  "output":"./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
   "dockerfile": "./Dockerfile",
   "defaultRunOptions": {
     "memoryMbytes": 2048,

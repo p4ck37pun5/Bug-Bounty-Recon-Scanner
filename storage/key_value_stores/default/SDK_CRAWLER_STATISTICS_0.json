@@ -1,26 +1,26 @@
 {
   "requestsFinished": 18,
   "requestsFailed": 4,
-  "requestsRetries": 6,
+  "requestsRetries": 4,
   "requestsFailedPerMinute": 1,
-  "requestsFinishedPerMinute": 6,
-  "requestMinDurationMillis": 498,
-  "requestMaxDurationMillis": 45135,
-  "requestTotalFailedDurationMillis": 4857,
-  "requestTotalFinishedDurationMillis": 197782,
-  "crawlerStartedAt": "2025-12-12T16:39:27.738Z",
-  "crawlerFinishedAt": "2025-12-12T16:42:20.222Z",
-  "statsPersistedAt": "2025-12-12T16:42:20.222Z",
-  "crawlerRuntimeMillis": 172712,
-  "crawlerLastStartTimestamp": 1765557567510,
+  "requestsFinishedPerMinute": 5,
+  "requestMinDurationMillis": 554,
+  "requestMaxDurationMillis": 83287,
+  "requestTotalFailedDurationMillis": 5205,
+  "requestTotalFinishedDurationMillis": 240819,
+  "crawlerStartedAt": "2025-12-12T20:50:15.235Z",
+  "crawlerFinishedAt": "2025-12-12T20:53:35.153Z",
+  "statsPersistedAt": "2025-12-12T20:53:35.153Z",
+  "crawlerRuntimeMillis": 200165,
+  "crawlerLastStartTimestamp": 1765572614988,
   "requestRetryHistogram": [
-    16,
-    6
+    18,
+    4
   ],
   "statsId": 0,
-  "requestAvgFailedDurationMillis": 1214,
-  "requestAvgFinishedDurationMillis": 10988,
-  "requestTotalDurationMillis": 202639,
+  "requestAvgFailedDurationMillis": 1301,
+  "requestAvgFinishedDurationMillis": 13379,
+  "requestTotalDurationMillis": 246024,
   "requestsTotal": 22,
   "requestsWithStatusCode": {
     "200": 13,
@@ -42,7 +42,7 @@
       "missing error code": {
         "Error": {
           "page.goto: net::ERR_EMPTY_RESPONSE at _": {
-            "count": 6
+            "count": 4
           }
         }
       }

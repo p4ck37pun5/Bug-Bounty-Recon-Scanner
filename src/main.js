@@ -355,8 +355,9 @@ async function followLinks(page, currentUrl, baseUrl, requestQueue, depth) {
 
 function runPythonAnalyzer() {
     return new Promise((resolve) => {
-        const proc = spawn('python', ['src/analyzer.py'], {
+        const proc = spawn('/opt/venv/bin/python', ['src/analyzer.py'], {
             stdio: 'inherit',
+            cwd: process.cwd(),
         });
         proc.on('close', () => resolve());
         proc.on('error', () => resolve());

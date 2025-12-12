@@ -1,9 +1,9 @@
 {
-  "usableSessionsCount": 29,
-  "retiredSessionsCount": 2,
+  "usableSessionsCount": 27,
+  "retiredSessionsCount": 1,
   "sessions": [
     {
-      "id": "session_qHAklH8Syf",
+      "id": "session_g2G8aPaw4Z",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -16,254 +16,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:28.459Z",
-      "createdAt": "2025-12-12T16:39:28.459Z",
+      "expiresAt": "2025-12-12T21:40:16.153Z",
+      "createdAt": "2025-12-12T20:50:16.153Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_dmi8qivaa7",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:28.465Z",
-      "createdAt": "2025-12-12T16:39:28.465Z",
-      "usageCount": 13,
-      "maxUsageCount": 50,
-      "errorScore": 10
-    },
-    {
-      "id": "session_e5b24PiMx7",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:28.486Z",
-      "createdAt": "2025-12-12T16:39:28.486Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_16b3ngqqiJ",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:31.293Z",
-      "createdAt": "2025-12-12T16:39:31.293Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_Z96siCnQun",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:31.801Z",
-      "createdAt": "2025-12-12T16:39:31.801Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_BG07yw3vHX",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:32.015Z",
-      "createdAt": "2025-12-12T16:39:32.015Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_TiVyVNSIlF",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:32.631Z",
-      "createdAt": "2025-12-12T16:39:32.631Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_Db5vdWYFEJ",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:53.803Z",
-      "createdAt": "2025-12-12T16:39:53.803Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_qgTrLbtijp",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:54.078Z",
-      "createdAt": "2025-12-12T16:39:54.078Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_5rHqCWRe4b",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:56.182Z",
-      "createdAt": "2025-12-12T16:39:56.182Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_wucys8nzw2",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:29:56.210Z",
-      "createdAt": "2025-12-12T16:39:56.210Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_5uXD2p7FIb",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:17.761Z",
-      "createdAt": "2025-12-12T16:40:17.761Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_tgW5r0Ox6F",
-      "cookieJar": {
-        "version": "tough-cookie@6.0.0",
-        "storeType": "MemoryCookieStore",
-        "rejectPublicSuffixes": true,
-        "enableLooseMode": false,
-        "allowSpecialUseDomain": true,
-        "prefixSecurity": "silent",
-        "cookies": []
-      },
-      "userData": {},
-      "maxErrorScore": 3,
-      "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:17.807Z",
-      "createdAt": "2025-12-12T16:40:17.807Z",
-      "usageCount": 0,
-      "maxUsageCount": 50,
-      "errorScore": 0
-    },
-    {
-      "id": "session_nY6ltn2nVU",
+      "id": "session_KjLQipNaYL",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -274,27 +34,67 @@
         "cookies": [
           {
             "key": "csrftoken",
-            "value": "gf8VBTBrSAPeG4kSTwLh8Izy3dIMyzox",
-            "expires": "2026-12-11T16:40:22.520Z",
+            "value": "5zRgFYWu9f77KO2B1gJW9QNidZaAXSrb",
+            "expires": "2026-12-11T20:50:32.976Z",
             "domain": "excellencequest.com",
             "path": "/",
             "hostOnly": true,
-            "creation": "2025-12-12T16:40:23.416Z",
-            "lastAccessed": "2025-12-12T16:41:04.236Z"
+            "creation": "2025-12-12T20:50:42.039Z",
+            "lastAccessed": "2025-12-12T20:50:45.572Z"
+          },
+          {
+            "key": "_ga_DTHN2W146S",
+            "value": "GS2.1.s1765572642$o1$g0$t1765572642$j60$l0$h0",
+            "expires": "2027-01-16T20:50:42.156Z",
+            "domain": "excellencequest.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2025-12-12T20:50:42.733Z",
+            "lastAccessed": "2025-12-12T20:50:45.572Z"
+          },
+          {
+            "key": "_ga",
+            "value": "GA1.1.254014168.1765572642",
+            "expires": "2027-01-16T20:50:42.177Z",
+            "domain": "excellencequest.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2025-12-12T20:50:42.733Z",
+            "lastAccessed": "2025-12-12T20:50:45.572Z"
+          },
+          {
+            "key": "_ga_7SP9NJWH34",
+            "value": "GS2.1.s1765572642$o1$g0$t1765572642$j60$l0$h0",
+            "expires": "2027-01-16T20:50:42.177Z",
+            "domain": "excellencequest.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2025-12-12T20:50:42.733Z",
+            "lastAccessed": "2025-12-12T20:50:45.572Z"
+          },
+          {
+            "key": "_clck",
+            "value": "eovb3p%5E2%5Eg1s%5E0%5E2172",
+            "expires": "2026-12-12T20:50:42.000Z",
+            "domain": "excellencequest.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2025-12-12T20:50:42.733Z",
+            "lastAccessed": "2025-12-12T20:50:45.572Z"
           }
         ]
       },
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:18.215Z",
-      "createdAt": "2025-12-12T16:40:18.215Z",
-      "usageCount": 12,
+      "expiresAt": "2025-12-12T21:40:16.158Z",
+      "createdAt": "2025-12-12T20:50:16.158Z",
+      "usageCount": 14,
       "maxUsageCount": 50,
-      "errorScore": 8.5
+      "errorScore": 10
     },
     {
-      "id": "session_K84kvWrzvd",
+      "id": "session_cRR46yVvvR",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -307,14 +107,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:19.283Z",
-      "createdAt": "2025-12-12T16:40:19.283Z",
+      "expiresAt": "2025-12-12T21:40:16.174Z",
+      "createdAt": "2025-12-12T20:50:16.174Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_nltF8RTIaN",
+      "id": "session_I1eGcjhDcc",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -327,14 +127,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:20.292Z",
-      "createdAt": "2025-12-12T16:40:20.292Z",
+      "expiresAt": "2025-12-12T21:40:18.427Z",
+      "createdAt": "2025-12-12T20:50:18.427Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_JjIRYI7sfP",
+      "id": "session_In64wRnCge",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -347,14 +147,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:23.511Z",
-      "createdAt": "2025-12-12T16:40:23.511Z",
+      "expiresAt": "2025-12-12T21:40:18.991Z",
+      "createdAt": "2025-12-12T20:50:18.991Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_kQSbx723ZI",
+      "id": "session_fOOplqKFca",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -367,14 +167,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:24.599Z",
-      "createdAt": "2025-12-12T16:40:24.599Z",
+      "expiresAt": "2025-12-12T21:40:19.133Z",
+      "createdAt": "2025-12-12T20:50:19.133Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_j83kkah34V",
+      "id": "session_M8gtMNspzM",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -387,14 +187,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:26.079Z",
-      "createdAt": "2025-12-12T16:40:26.079Z",
+      "expiresAt": "2025-12-12T21:40:19.621Z",
+      "createdAt": "2025-12-12T20:50:19.621Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_axgId7Klqo",
+      "id": "session_2Tbnc64biL",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -407,14 +207,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:27.196Z",
-      "createdAt": "2025-12-12T16:40:27.196Z",
+      "expiresAt": "2025-12-12T21:40:42.184Z",
+      "createdAt": "2025-12-12T20:50:42.184Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_rG9thY8Y1h",
+      "id": "session_yVHy9newgT",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -427,14 +227,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:27.823Z",
-      "createdAt": "2025-12-12T16:40:27.823Z",
+      "expiresAt": "2025-12-12T21:40:42.873Z",
+      "createdAt": "2025-12-12T20:50:42.873Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_buiqC92uxi",
+      "id": "session_nQriyL9iC9",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -447,14 +247,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:28.422Z",
-      "createdAt": "2025-12-12T16:40:28.422Z",
+      "expiresAt": "2025-12-12T21:40:44.032Z",
+      "createdAt": "2025-12-12T20:50:44.032Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_rmpsi0dlwT",
+      "id": "session_Ahi0jXdeBo",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -467,14 +267,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:30:29.575Z",
-      "createdAt": "2025-12-12T16:40:29.575Z",
+      "expiresAt": "2025-12-12T21:40:45.647Z",
+      "createdAt": "2025-12-12T20:50:45.647Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_Ug7dcKkH4a",
+      "id": "session_ybm8d4qZ4L",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -487,14 +287,54 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:04.462Z",
-      "createdAt": "2025-12-12T16:41:04.462Z",
+      "expiresAt": "2025-12-12T21:40:46.455Z",
+      "createdAt": "2025-12-12T20:50:46.455Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_RhgfxjrTwX",
+      "id": "session_u5FhWGi0kD",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:40:48.653Z",
+      "createdAt": "2025-12-12T20:50:48.653Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_KtLvF1LE85",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:40:51.901Z",
+      "createdAt": "2025-12-12T20:50:51.901Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_t4FNukpYL3",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -505,67 +345,67 @@
         "cookies": [
           {
             "key": "_ga",
-            "value": "GA1.1.1477582923.1765557668",
-            "expires": "2027-01-16T16:42:00.803Z",
+            "value": "GA1.1.561492559.1765572670",
+            "expires": "2027-01-16T20:53:25.664Z",
             "domain": "excellencequest.com",
             "path": "/",
             "hostOnly": false,
-            "creation": "2025-12-12T16:41:08.587Z",
-            "lastAccessed": "2025-12-12T16:42:19.803Z"
+            "creation": "2025-12-12T20:51:13.818Z",
+            "lastAccessed": "2025-12-12T20:53:34.824Z"
           },
           {
             "key": "_ga_DTHN2W146S",
-            "value": "GS2.1.s1765557668$o1$g1$t1765557724$j4$l0$h0",
-            "expires": "2027-01-16T16:42:04.322Z",
+            "value": "GS2.1.s1765572670$o1$g1$t1765572805$j60$l0$h0",
+            "expires": "2027-01-16T20:53:25.696Z",
             "domain": "excellencequest.com",
             "path": "/",
             "hostOnly": false,
-            "creation": "2025-12-12T16:41:08.587Z",
-            "lastAccessed": "2025-12-12T16:42:19.803Z"
+            "creation": "2025-12-12T20:51:13.818Z",
+            "lastAccessed": "2025-12-12T20:53:34.825Z"
           },
           {
             "key": "_ga_7SP9NJWH34",
-            "value": "GS2.1.s1765557668$o1$g1$t1765557724$j4$l0$h0",
-            "expires": "2027-01-16T16:42:04.338Z",
+            "value": "GS2.1.s1765572670$o1$g1$t1765572805$j60$l0$h0",
+            "expires": "2027-01-16T20:53:25.707Z",
             "domain": "excellencequest.com",
             "path": "/",
             "hostOnly": false,
-            "creation": "2025-12-12T16:41:08.587Z",
-            "lastAccessed": "2025-12-12T16:42:19.803Z"
+            "creation": "2025-12-12T20:51:13.818Z",
+            "lastAccessed": "2025-12-12T20:53:34.825Z"
           },
           {
             "key": "_clck",
-            "value": "1n0syyj%5E2%5Eg1s%5E0%5E2172",
-            "expires": "2026-12-12T16:41:09.000Z",
+            "value": "11tdjh1%5E2%5Eg1s%5E0%5E2172",
+            "expires": "2026-12-12T20:51:11.000Z",
             "domain": "excellencequest.com",
             "path": "/",
             "hostOnly": false,
-            "creation": "2025-12-12T16:41:30.582Z",
-            "lastAccessed": "2025-12-12T16:42:19.803Z"
+            "creation": "2025-12-12T20:51:13.819Z",
+            "lastAccessed": "2025-12-12T20:53:34.824Z"
           },
           {
             "key": "_clsk",
-            "value": "6lt694%5E1765557721732%5E3%5E1%5En.clarity.ms%2Fcollect",
-            "expires": "2025-12-13T16:42:01.000Z",
+            "value": "urxf1t%5E1765572809432%5E5%5E1%5Eo.clarity.ms%2Fcollect",
+            "expires": "2025-12-13T20:53:29.000Z",
             "domain": "excellencequest.com",
             "path": "/",
             "hostOnly": false,
-            "creation": "2025-12-12T16:41:30.582Z",
-            "lastAccessed": "2025-12-12T16:42:19.803Z"
+            "creation": "2025-12-12T20:51:13.819Z",
+            "lastAccessed": "2025-12-12T20:53:34.825Z"
           }
         ]
       },
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:04.464Z",
-      "createdAt": "2025-12-12T16:41:04.464Z",
-      "usageCount": 7,
+      "expiresAt": "2025-12-12T21:40:51.904Z",
+      "createdAt": "2025-12-12T20:50:51.904Z",
+      "usageCount": 14,
       "maxUsageCount": 50,
-      "errorScore": 0
+      "errorScore": 1.5
     },
     {
-      "id": "session_hCdEqm7XDN",
+      "id": "session_wo55nhWHAH",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -578,14 +418,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:04.475Z",
-      "createdAt": "2025-12-12T16:41:04.475Z",
+      "expiresAt": "2025-12-12T21:40:53.840Z",
+      "createdAt": "2025-12-12T20:50:53.840Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_IOIHY85Rsf",
+      "id": "session_utAPghHinQ",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -598,14 +438,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:08.700Z",
-      "createdAt": "2025-12-12T16:41:08.700Z",
+      "expiresAt": "2025-12-12T21:40:56.890Z",
+      "createdAt": "2025-12-12T20:50:56.890Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_36RHfZ6b68",
+      "id": "session_VO7ln22WQO",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -618,14 +458,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:30.690Z",
-      "createdAt": "2025-12-12T16:41:30.690Z",
+      "expiresAt": "2025-12-12T21:40:58.121Z",
+      "createdAt": "2025-12-12T20:50:58.121Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_usFuebMJZI",
+      "id": "session_aBIsZuigEw",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -638,14 +478,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:31.071Z",
-      "createdAt": "2025-12-12T16:41:31.071Z",
+      "expiresAt": "2025-12-12T21:40:58.785Z",
+      "createdAt": "2025-12-12T20:50:58.785Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_i2xnpoBFzg",
+      "id": "session_h0B377DHpF",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -658,14 +498,14 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:55.533Z",
-      "createdAt": "2025-12-12T16:41:55.533Z",
+      "expiresAt": "2025-12-12T21:40:59.406Z",
+      "createdAt": "2025-12-12T20:50:59.406Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0
     },
     {
-      "id": "session_LEZk5x5Mgm",
+      "id": "session_HvEnKgeXpg",
       "cookieJar": {
         "version": "tough-cookie@6.0.0",
         "storeType": "MemoryCookieStore",
@@ -678,8 +518,148 @@
       "userData": {},
       "maxErrorScore": 3,
       "errorScoreDecrement": 0.5,
-      "expiresAt": "2025-12-12T17:31:55.597Z",
-      "createdAt": "2025-12-12T16:41:55.597Z",
+      "expiresAt": "2025-12-12T21:41:02.348Z",
+      "createdAt": "2025-12-12T20:51:02.348Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_qYkohldTJf",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:41:13.908Z",
+      "createdAt": "2025-12-12T20:51:13.908Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_M17ejBh6UJ",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:41:15.194Z",
+      "createdAt": "2025-12-12T20:51:15.194Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_AxOAduobO0",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:41:20.211Z",
+      "createdAt": "2025-12-12T20:51:20.211Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_rVx9di4D96",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:41:24.308Z",
+      "createdAt": "2025-12-12T20:51:24.308Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_lvURkc5rQi",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:42:47.661Z",
+      "createdAt": "2025-12-12T20:52:47.661Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_qnyMWkGdoS",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:43:16.510Z",
+      "createdAt": "2025-12-12T20:53:16.510Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_fyqLOrrW2M",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-12-12T21:43:16.644Z",
+      "createdAt": "2025-12-12T20:53:16.644Z",
       "usageCount": 0,
       "maxUsageCount": 50,
       "errorScore": 0

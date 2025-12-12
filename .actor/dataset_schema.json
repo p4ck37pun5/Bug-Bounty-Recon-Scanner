@@ -1,20 +1,30 @@
 {
-  "views": [
-    {
-      "title": "High risk findings",
-      "filter": {
-        "field": "riskScore",
-        "operator": ">=",
-        "value": 70
-      }
-    },
-    {
-      "title": "Exposed admin panels",
-      "filter": {
-        "field": "riskTags",
-        "operator": "contains",
-        "value": "exposed_admin"
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": { "type": "string" },
+      "status": { "type": "integer" },
+      "type": { "type": "string" },
+      "isHttps": { "type": "boolean" },
+      "baseUrl": { "type": "string" },
+      "riskScore": { "type": "number" },
+      "riskTags": { "type": "array", "items": { "type": "string" } },
+      "headerFindings": { "type": "object" },
+      "pageFindings": { "type": "object" },
+      "timestamp": { "type": "string" }
+    }
+  },
+  "views": {
+    "default": {
+      "title": "All Results",
+      "transformation": {
+        "fields": ["url", "riskScore", "riskTags", "status"]
+      },
+      "display": {
+        "component": "table"
       }
     }
-  ]
+  }
 }
