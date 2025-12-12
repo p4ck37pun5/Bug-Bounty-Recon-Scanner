@@ -1,0 +1,9 @@
+{
+	"id": "boospIy9EOV24Gx",
+	"json": "{\"id\":\"boospIy9EOV24Gx\",\"url\":\"https://httpbin.org/config\",\"uniqueKey\":\"https://httpbin.org/config\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://httpbin.org\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://httpbin.org/config",
+	"url": "https://httpbin.org/config"
+}

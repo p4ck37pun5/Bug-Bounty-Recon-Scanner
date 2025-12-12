@@ -1,0 +1,9 @@
+{
+	"id": "zTMKR4TiVMlW5K8",
+	"json": "{\"id\":\"zTMKR4TiVMlW5K8\",\"url\":\"https://httpstat.us/.env\",\"uniqueKey\":\"https://httpstat.us/.env\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://httpstat.us\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://httpstat.us/.env",
+	"url": "https://httpstat.us/.env"
+}

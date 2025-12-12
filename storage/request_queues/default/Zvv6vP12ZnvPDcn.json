@@ -1,0 +1,9 @@
+{
+	"id": "Zvv6vP12ZnvPDcn",
+	"json": "{\"id\":\"Zvv6vP12ZnvPDcn\",\"url\":\"https://httpbin.org\",\"uniqueKey\":\"https://httpbin.org\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"depth\":0,\"type\":\"page\",\"baseUrl\":\"https://httpbin.org\"}}",
+	"method": "GET",
+	"orderNo": 1765543276488,
+	"retryCount": 0,
+	"uniqueKey": "https://httpbin.org",
+	"url": "https://httpbin.org"
+}

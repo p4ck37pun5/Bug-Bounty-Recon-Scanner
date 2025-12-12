@@ -1,0 +1,9 @@
+{
+	"id": "MhpA8WYTgvPn2X6",
+	"json": "{\"id\":\"MhpA8WYTgvPn2X6\",\"url\":\"https://example.com/admin\",\"uniqueKey\":\"https://example.com/admin\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://example.com\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://example.com/admin",
+	"url": "https://example.com/admin"
+}

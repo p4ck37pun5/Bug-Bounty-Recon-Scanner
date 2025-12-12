@@ -1,0 +1,9 @@
+{
+	"id": "K45MAiIC2R4kbzZ",
+	"json": "{\"id\":\"K45MAiIC2R4kbzZ\",\"url\":\"https://httpstat.us\",\"uniqueKey\":\"https://httpstat.us\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"depth\":0,\"type\":\"page\",\"baseUrl\":\"https://httpstat.us\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://httpstat.us",
+	"url": "https://httpstat.us"
+}

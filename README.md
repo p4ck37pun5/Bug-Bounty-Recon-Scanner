@@ -117,7 +117,6 @@ The Bug Bounty Recon Scanner crawls your target domains and automatically flags 
 ]
 ```
 
-
 ## 👥 Who Benefits
 
 | Role | Use Case |

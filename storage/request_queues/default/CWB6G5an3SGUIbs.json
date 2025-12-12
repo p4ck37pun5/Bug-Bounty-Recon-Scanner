@@ -1,0 +1,9 @@
+{
+	"id": "CWB6G5an3SGUIbs",
+	"json": "{\"id\":\"CWB6G5an3SGUIbs\",\"url\":\"https://example.com/config\",\"uniqueKey\":\"https://example.com/config\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://example.com\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://example.com/config",
+	"url": "https://example.com/config"
+}

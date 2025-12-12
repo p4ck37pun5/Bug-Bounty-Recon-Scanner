@@ -1,0 +1,9 @@
+{
+	"id": "nTIIO7S6XRNaKgB",
+	"json": "{\"id\":\"nTIIO7S6XRNaKgB\",\"url\":\"https://httpstat.us/config\",\"uniqueKey\":\"https://httpstat.us/config\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://httpstat.us\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://httpstat.us/config",
+	"url": "https://httpstat.us/config"
+}

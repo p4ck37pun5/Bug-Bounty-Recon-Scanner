@@ -1,0 +1,9 @@
+{
+	"id": "RNvsUpEMtCCTL37",
+	"json": "{\"id\":\"RNvsUpEMtCCTL37\",\"url\":\"https://example.com/.env\",\"uniqueKey\":\"https://example.com/.env\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://example.com\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://example.com/.env",
+	"url": "https://example.com/.env"
+}

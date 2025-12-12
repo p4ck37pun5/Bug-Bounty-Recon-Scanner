@@ -1,0 +1,9 @@
+{
+	"id": "9C9r5yZM38WGKEU",
+	"json": "{\"id\":\"9C9r5yZM38WGKEU\",\"url\":\"https://httpstat.us/admin\",\"uniqueKey\":\"https://httpstat.us/admin\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"type\":\"admin\",\"baseUrl\":\"https://httpstat.us\"}}",
+	"method": "GET",
+	"orderNo": 1765543391399,
+	"retryCount": 0,
+	"uniqueKey": "https://httpstat.us/admin",
+	"url": "https://httpstat.us/admin"
+}

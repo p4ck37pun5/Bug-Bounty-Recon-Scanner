@@ -1,9 +1,16 @@
 {
   "startUrls": [
-    "https://httpbin.org",
-    "https://example.com",
-    "https://httpstat.us"
+    {
+      "url": "https://httpbin.org"
+    },
+    {
+      "url": "https://example.com"
+    },
+    {
+      "url": "https://httpstat.us"
+    }
   ],
+  "adminPaths": ["/admin", "/.env", "/config"],
   "maxRequests": 20,
   "maxDepth": 1,
   "checkXSS": false,

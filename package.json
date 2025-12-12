@@ -1,7 +1,8 @@
 {
   "name": "bug-bounty-recon-scanner",
   "version": "0.1.0",
-  "description": "Automated recon for bug bounty hunters: Find exposed admin panels, missing security headers, .env files, and weak configs across domains. Export directly to Burp Suite.",
+  "type": "module",
+  "description": "Bug bounty recon tool",
   "main": "src/main.js",
   "scripts": {
     "start": "node src/main.js"

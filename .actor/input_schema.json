@@ -6,83 +6,77 @@
     "startUrls": {
       "title": "Start URLs / domains",
       "type": "array",
-      "description": "List of starting URLs or domains (https://example.com or *.example.com).",
+      "description": "List of starting URLs or domains to scan for vulnerabilities.",
+      "editor": "requestListSources",
+      "prefill": [
+        { "url": "https://httpbin.org" },
+        { "url": "https://example.com" }
+      ],
       "items": {
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "url": {
+            "title": "URL",
+            "type": "string",
+            "description": "Target URL or domain to scan"
+          }
+        },
+        "required": ["url"],
+        "additionalProperties": false
       }
     },
     "adminPaths": {
       "title": "Admin / sensitive paths",
       "type": "array",
-      "description": "Common admin or sensitive paths to probe on each domain.",
-      "items": {
-        "type": "string"
-      },
+      "description": "Select common admin/sensitive paths to probe (multi-select).",
+      "editor": "select",
       "default": [
         "/admin",
         "/admin/login",
         "/wp-admin",
-        "/wp-login.php",
-        "/login",
-        "/signin",
-        "/cpanel",
-        "/dashboard",
-        "/.env",
-        "/config",
-        "/config.json",
-        "/backup",
-        "/backup.sql",
-        "/robots.txt",
-        "/sitemap.xml",
-        "/.git/HEAD"
-      ]
+        "/login"
+      ],
+      "items": {
+        "type": "string",
+        "enumSuggestedValues": [
+          "/admin", "/admin/login", "/administrator", "/wp-admin", "/wp-login.php",
+          "/login", "/signin", "/auth", "/dashboard", "/panel", "/cpanel",
+          "/controlpanel", "/manage", "/backend", "/.env",
+          "/config", "/config.json", "/backup", "/backup.sql",
+          "/robots.txt", "/sitemap.xml", "/.git/HEAD", "/db.sql"
+        ]
+      }
     },
     "maxDepth": {
       "title": "Max crawl depth",
       "type": "integer",
-      "description": "How many link levels deep to crawl from each start URL.",
+      "description": "Maximum link levels to follow from start URLs.",
       "default": 2,
+      "editor": "number",
       "minimum": 0,
       "maximum": 5
     },
     "maxRequests": {
       "title": "Max requests",
       "type": "integer",
-      "description": "Limit total number of HTTP requests per run.",
+      "description": "Total HTTP requests limit per run.",
       "default": 500,
+      "editor": "number",
       "minimum": 1,
       "maximum": 10000
     },
     "checkXSS": {
-      "title": "Enable basic XSS reflection check",
+      "title": "Enable XSS check",
       "type": "boolean",
-      "description": "If true, actor will try a simple reflected XSS probe in text inputs.",
-      "default": true
+      "description": "Test basic XSS reflection on forms (non-intrusive).",
+      "default": true,
+      "editor": "checkbox"
     },
     "proxyConfiguration": {
-      "title": "Proxy configuration",
+      "title": "Proxy settings",
       "type": "object",
-      "description": "Use proxies (recommended).",
-      "properties": {
-        "useApifyProxy": {
-          "type": "boolean",
-          "title": "Use Apify proxy",
-          "default": true
-        },
-        "apifyProxyGroups": {
-          "type": "array",
-          "title": "Proxy groups",
-          "items": {
-            "type": "string"
-          },
-          "default": ["RESIDENTIAL"]
-        },
-        "apifyProxyCountry": {
-          "type": "string",
-          "title": "Proxy country",
-          "default": "US"
-        }
-      }
+      "description": "Proxy configuration for WAF bypass and geo-targeting.",
+      "editor": "proxy"
     }
   },
   "required": ["startUrls"],
