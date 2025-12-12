@@ -1,0 +1,20 @@
+{
+  "views": [
+    {
+      "title": "High risk findings",
+      "filter": {
+        "field": "riskScore",
+        "operator": ">=",
+        "value": 70
+      }
+    },
+    {
+      "title": "Exposed admin panels",
+      "filter": {
+        "field": "riskTags",
+        "operator": "contains",
+        "value": "exposed_admin"
+      }
+    }
+  ]
+}

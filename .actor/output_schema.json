@@ -1,0 +1,20 @@
+{
+  "title": "Bug Bounty Recon Scanner Output",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": { "type": "string" },
+    "status": { "type": "integer" },
+    "type": { "type": "string" },
+    "isHttps": { "type": "boolean" },
+    "baseUrl": { "type": "string" },
+    "riskScore": { "type": "number" },
+    "riskTags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "headerFindings": { "type": "object" },
+    "pageFindings": { "type": "object" },
+    "timestamp": { "type": "string", "format": "date-time" }
+  }
+}
