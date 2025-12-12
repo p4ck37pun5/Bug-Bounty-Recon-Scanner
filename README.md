@@ -1,6 +1,6 @@
 # Bug Bounty Recon Scanner
 
-**Automated attack surface mapper for bug bounty hunters, red teams, and DevSecOps. Discovers exposed admin panels, missing security headers, sensitive files (.env, config, backups), and weak HTTPS configurations across domains. Export-ready JSON/CSV for Burp Suite, Nuclei, and custom workflows.**
+Automated attack surface mapper for bug bounty hunters, red teams, and DevSecOps. Discovers exposed admin panels, missing security headers, sensitive files (.env, config, backups), and weak HTTPS configurations across domains. Export-ready JSON/CSV for Burp Suite, Nuclei, and custom workflows.
 
 ## 🎯 What It Does
 
@@ -202,7 +202,6 @@ bug_bounty_recon_scanner/
 ## 🤝 Support
 
 - **Issues**: Apify Console → Issues tab
-- **Discord**: [Apify Community](https://discord.gg/apify)
 - **X**: `@iamuendo`
 - **Custom requests**: Contact via Apify messaging
 

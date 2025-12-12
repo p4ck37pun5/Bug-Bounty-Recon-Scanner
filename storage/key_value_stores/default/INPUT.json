@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    "https://httpbin.org",
+    "https://example.com",
+    "https://httpstat.us"
+  ],
+  "maxRequests": 20,
+  "maxDepth": 1,
+  "checkXSS": false,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}
