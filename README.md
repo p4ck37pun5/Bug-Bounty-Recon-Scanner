@@ -14,7 +14,6 @@ The Bug Bounty Recon Scanner crawls your target domains and automatically flags 
 
 **Perfect for:** HackerOne, Bugcrowd, Intigriti hunters needing fast recon on new invites.
 
-## 🚀 Key Features
 
 ## 🚀 Key Features
 
